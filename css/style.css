@@ -1,0 +1,144 @@
+/* =========================================================
+   Portfolio - shared stylesheet (used by every page)
+   Simple theme: white page, dark text, one green accent
+   ========================================================= */
+
+/* 1. Colours (change them here once) */
+:root {
+  --green: #1b6b4a;        /* the one accent colour */
+  --green-dark: #123524;   /* navbar and footer */
+  --green-light: #eef5f1;  /* very light tint for table headers and notes */
+  --ink: #222;
+  --muted: #666;
+  --line: #dcdcdc;
+}
+
+/* 2. Base */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.7; padding-top: 60px; }
+h1, h2, h3, h4 { color: #111; font-weight: 600; line-height: 1.3; }
+h2 { font-size: 1.6rem; margin-bottom: 1rem; }
+h3 { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
+p, li { max-width: 75ch; }
+a { color: var(--green); }
+a:hover { color: var(--green-dark); }
+code { color: #8a2a2a; background: #f3f3f3; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+
+/* 3. Buttons */
+.btn { border-radius: 8px; font-weight: 500; }
+.btn-green { background: var(--green); border-color: var(--green); color: #fff; }
+.btn-green:hover { background: var(--green-dark); border-color: var(--green-dark); color: #fff; }
+.btn-outline-green { border: 1px solid var(--green); color: var(--green); background: #fff; }
+.btn-outline-green:hover { background: var(--green); color: #fff; }
+
+/* 4. Navbar */
+.navbar-portfolio { background: var(--green-dark); }
+.navbar-portfolio .navbar-brand { font-weight: 600; }
+.navbar-portfolio .nav-link { color: #cfd9d3; padding: .5rem .8rem; }
+.navbar-portfolio .nav-link:hover { color: #fff; }
+.navbar-portfolio .nav-link.active { color: #fff; box-shadow: inset 0 -2px 0 #fff; }
+
+/* 5. Home hero: plain, no gradient */
+.hero { padding: 4rem 0; border-bottom: 1px solid var(--line); }
+.hero h1 { font-size: clamp(2rem, 5vw, 2.9rem); }
+.hero .subtitle { color: var(--green); font-size: 1.3rem; font-weight: 600; margin-bottom: 1rem; }
+.hero-img { max-width: 320px; width: 100%; }
+.hero-photo { width: 100%; max-width: 340px; height: auto; aspect-ratio: 8 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 8px 24px rgba(0, 0, 0, .12); }
+.about-works { padding: 1.4rem 1.5rem; }
+.about-works h3 { margin-bottom: .2rem; }
+.skill-row { margin-bottom: 1rem; }
+.skill-row:last-child { margin-bottom: 0; }
+.skill-row .progress { height: .6rem; margin-top: .25rem; background: var(--green-light); }
+.skill-row .progress-bar { background: var(--green); }
+
+/* 6. Inner page title */
+.page-hero { background: var(--green-light); border-bottom: 1px solid var(--line); padding: 2.2rem 0 1.8rem; }
+.page-hero h1 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
+.page-hero p { color: var(--muted); margin: 0; }
+.breadcrumb { font-size: .9rem; }
+
+/* 7. Sections: plain text separated by thin lines (no boxes) */
+.section-pad { padding: 3.5rem 0; }
+.section-title { margin-bottom: 2rem; }
+.section-title p { color: var(--muted); }
+.topic { padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.topic:last-child { border-bottom: 0; }
+
+/* 8. Cards (home page) */
+.skill-card { border: 1px solid var(--line); border-radius: 8px; height: 100%; }
+.skill-card:hover { border-color: var(--green); }
+.skill-icon { font-size: 1.8rem; color: var(--green); line-height: 1; margin-bottom: .6rem; }
+.info-card { border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; height: 100%; }
+.info-card h3, .info-card h4 { margin-top: 0; font-size: 1.05rem; }
+.info-card i { color: var(--green); }
+
+/* 9. Tables */
+.table-wrap { overflow-x: auto; }
+.table thead th { background: var(--green-light); border-bottom: 2px solid var(--green); }
+
+/* 10. Demonstrations */
+.demo-label { display: block; color: var(--green); font-weight: 600; margin-bottom: .4rem; }
+.demo-area { border: 1px solid var(--line); border-radius: 8px; padding: 1.2rem; margin-bottom: 1rem; overflow-x: auto; }
+.code-box { position: relative; background: #f6f6f6; color: #222; border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin: .5rem 0 1rem; max-height: 420px; overflow: auto; font-size: .85rem; line-height: 1.5; }
+.code-box code { background: none; color: inherit; padding: 0; font-size: inherit; white-space: pre; }
+.code-box .copy-btn { position: sticky; float: right; top: 0; margin: -.3rem -.2rem 0 .5rem; font-size: .75rem; padding: .1rem .6rem; background: #fff; }
+.code-title { font-weight: 600; margin: 1rem 0 0; }
+.proves { border-left: 4px solid var(--green); background: var(--green-light); padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; }
+.proves h4 { font-size: 1.05rem; margin: 0 0 .3rem; }
+.explain li { margin-bottom: .3rem; }
+
+/* 11. Full stack diagram and demo */
+.stack-diagram { display: flex; align-items: stretch; justify-content: center; gap: .5rem; flex-wrap: wrap; }
+.stack-diagram .node { flex: 1 1 170px; max-width: 220px; border: 2px solid var(--green); border-radius: 8px; padding: .9rem; text-align: center; }
+.stack-diagram .node i { font-size: 1.6rem; color: var(--green); display: block; }
+.stack-diagram .node span { display: block; color: var(--muted); font-size: .85rem; }
+.stack-diagram .link { display: flex; flex-direction: column; justify-content: center; align-items: center; font-size: .78rem; color: var(--muted); min-width: 110px; text-align: center; }
+.tier-box { border: 1px solid var(--line); border-radius: 8px; padding: 1rem; height: 100%; }
+.tier-box h4 { font-size: 1rem; }
+.log-list { padding-left: 1.2rem; font-size: .85rem; max-height: 190px; overflow-y: auto; margin: 0; }
+
+/* 12. HTML page demos */
+.plain-form label { display: block; margin-top: .6rem; font-weight: 600; }
+.plain-form input[type="text"], .plain-form input[type="email"], .plain-form input[type="password"], .plain-form select, .plain-form textarea { width: 100%; padding: .4rem .6rem; border: 1px solid #999; border-radius: 6px; }
+.plain-form fieldset { border: 1px solid #999; border-radius: 8px; padding: 1rem 1.2rem; }
+.plain-form button { margin-top: 1rem; padding: .45rem 1.3rem; border: 0; border-radius: 8px; background: var(--green); color: #fff; font-weight: 500; }
+.semantic-map { display: grid; gap: 6px; font-size: .85rem; text-align: center; grid-template-columns: 2fr 1fr; max-width: 520px; }
+.semantic-map div { padding: .6rem; border: 1px solid var(--green); border-radius: 6px; background: #fff; }
+.semantic-map .wide { grid-column: 1 / -1; background: var(--green-light); }
+
+/* 13. CSS page visuals */
+.box-model { background: #f6c7a1; padding: 22px; border-radius: 6px; text-align: center; max-width: 380px; font-size: .85rem; }
+.box-model .b { background: #fbe08a; padding: 18px; }
+.box-model .p { background: #b9e2a6; padding: 18px; }
+.box-model .c { background: #7cc7e8; padding: 14px; font-weight: 700; }
+.flex-box { display: flex; gap: 8px; border: 1px solid var(--line); border-radius: 8px; padding: 10px; min-height: 90px; }
+.flex-box div, .grid-box div { background: var(--green); color: #fff; padding: .6rem 1.1rem; border-radius: 6px; }
+.grid-box { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 8px; border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+
+/* 14. Footer */
+.footer-site { background: var(--green-dark); color: #c5d3cb; padding: 3rem 0 1.2rem; margin-top: 2rem; }
+.footer-site h2, .footer-site h3 { color: #fff; font-size: 1.1rem; margin-top: 0; }
+.footer-site a { color: #c5d3cb; text-decoration: none; }
+.footer-site a:hover { color: #fff; text-decoration: underline; }
+.footer-site ul { list-style: none; padding: 0; margin: 0; }
+.footer-site li { margin-bottom: .3rem; }
+.social a { display: inline-block; font-size: 1.3rem; margin-right: .9rem; }
+.footer-bottom { border-top: 1px solid rgba(255, 255, 255, .2); margin-top: 1.8rem; padding-top: 1rem; font-size: .9rem; }
+.social-light a { color: var(--green); }
+.social-light a:hover { color: var(--green-dark); }
+
+/* 15. Back-to-top button */
+#toTop { position: fixed; right: 16px; bottom: 16px; width: 40px; height: 40px; border-radius: 8px; border: 0; background: var(--green); color: #fff; display: none; z-index: 1030; }
+#toTop.show { display: block; }
+
+/* 16. Responsive tweaks (media queries) */
+@media (max-width: 767.98px) {
+  .hero { padding: 2.5rem 0; text-align: center; }
+  .stack-diagram .link { min-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Footer: Get in touch */
+.footer-contact li { display: flex; align-items: flex-start; gap: .6rem; margin-bottom: .6rem; word-break: break-word; }
+.footer-contact i { color: #fff; font-size: 1.05rem; line-height: 1.5; }
