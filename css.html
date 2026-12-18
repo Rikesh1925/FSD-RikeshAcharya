@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CSS introduction, selectors, box model, Flexbox, Grid, media queries and a hover profile card.">
+  <title>CSS | Rikesh Acharya</title>
+  <!-- Bootstrap 5.3.8 and Bootstrap Icons 1.11.3 (loaded from CDN, internet needed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our own shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<!-- Navigation bar (fixed at top, collapses on small screens) -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Rikesh Acharya</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<header class="page-hero"><div class="container">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">CSS</li></ol></nav>
+  <h1>CSS (Cascading Style Sheets)</h1>
+  <p>The language that controls how HTML content looks and how it adapts to different screens.</p>
+</div></header>
+
+<div class="container mt-4"><div class="row g-4">
+<div class="col-lg-9 mx-auto">
+
+<section id="intro" class="topic">
+  <h2>Definition and Introduction</h2>
+  <p><strong>CSS</strong> stands for Cascading Style Sheets. It is the language used to describe the <em>presentation</em> of an HTML document: colours, fonts, spacing, layout and animation. A CSS rule has a <strong>selector</strong> (which elements to style) and a <strong>declaration block</strong> with properties and values.</p>
+  <p>The word <em>cascading</em> means that when several rules apply to the same element, the browser decides which one wins using three things: the <strong>importance</strong> of the rule, its <strong>specificity</strong> (an id is stronger than a class, and a class is stronger than a tag) and the <strong>order</strong> in which the rules appear (later rules win).</p>
+  <h3>Importance of CSS in web development</h3>
+  <ul>
+    <li><strong>Separation of concerns:</strong> HTML keeps the content and CSS keeps the design, so each can be changed without breaking the other.</li>
+    <li><strong>Consistency:</strong> one stylesheet can style hundreds of pages.</li>
+    <li><strong>Responsive design:</strong> one page can look good on a phone, a tablet and a desktop.</li>
+    <li><strong>Performance and maintenance:</strong> the browser stores the CSS file, so pages load faster and changes are made in one place.</li>
+  </ul>
+</section>
+
+<section id="types" class="topic">
+  <h2>Types of CSS</h2>
+  <div class="table-wrap"><table class="table table-striped align-middle">
+    <thead><tr><th>Type</th><th>Where the CSS is written</th><th>When to use it</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Inline</strong></td><td>In the <code>style</code> attribute of one element</td><td>Quick single changes; not recommended for whole sites</td></tr>
+      <tr><td><strong>Internal</strong></td><td>In a <code>&lt;style&gt;</code> tag inside <code>&lt;head&gt;</code></td><td>Styles for one page only</td></tr>
+      <tr><td><strong>External</strong></td><td>In a separate <code>.css</code> file linked with <code>&lt;link&gt;</code></td><td>Best practice: shared by many pages (this portfolio uses <code>css/style.css</code>)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="selectors" class="topic">
+  <h2>CSS Selectors and Properties</h2>
+  <p>Selectors choose which HTML elements receive the style. Properties are the features that are changed.</p>
+  <div class="table-wrap"><table class="table table-striped">
+    <thead><tr><th>Selector</th><th>Meaning</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>Element</td><td>All elements of that tag</td><td><code>p { color: black; }</code></td></tr>
+      <tr><td>Class</td><td>Elements with that class (reusable)</td><td><code>.card { padding: 1rem; }</code></td></tr>
+      <tr><td>ID</td><td>One unique element</td><td><code>#menu { width: 200px; }</code></td></tr>
+      <tr><td>Group</td><td>Several selectors share one rule</td><td><code>h1, h2 { margin: 0; }</code></td></tr>
+      <tr><td>Descendant</td><td>Elements inside another element</td><td><code>nav a { color: white; }</code></td></tr>
+      <tr><td>Pseudo-class</td><td>Special state, such as hover</td><td><code>a:hover { color: green; }</code></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="styling" class="topic">
+  <h2>Colours, Backgrounds, Fonts and Borders</h2>
+  <p><strong>Output:</strong> any element with <code>class="banner"</code> shows white bold text on a green gradient background with a bright green rounded border.</p>
+</section>
+
+<section id="box-model" class="topic">
+  <h2>Margin, Padding and the Box Model</h2>
+  <p>Every HTML element is treated as a rectangular box. The <strong>box model</strong> has four layers, from inside to outside:</p>
+  <div class="row g-3 align-items-center">
+    <div class="col-md-6"><ul>
+      <li><strong>Content:</strong> the text or image.</li>
+      <li><strong>Padding:</strong> space between the content and the border.</li>
+      <li><strong>Border:</strong> the line around the padding.</li>
+      <li><strong>Margin:</strong> space outside the border that separates the element from others.</li>
+    </ul>
+    <p>With <code>box-sizing: border-box;</code> the width includes the padding and border, which makes layouts easier to calculate.</p></div>
+    <div class="col-md-6"><div class="box-model" role="img" aria-label="Box model: margin, border, padding, content">Margin<div class="b">Border<div class="p">Padding<div class="c">Content</div></div></div></div></div>
+  </div>
+</section>
+
+<section id="layout" class="topic">
+  <h2>Flexbox and CSS Grid</h2>
+  <p><strong>Flexbox</strong> arranges items in <em>one direction</em> (a row or a column). It is ideal for navigation bars, button groups and centring. <strong>CSS Grid</strong> arranges items in <em>rows and columns at the same time</em>, which is ideal for page layouts and galleries.</p>
+  <span class="demo-label">▶ Try it: Flexbox</span>
+  <div class="demo-area">
+    <label for="justifySel" class="fw-semibold">justify-content:</label>
+    <select id="justifySel" class="form-select w-auto d-inline-block ms-2 mb-3" data-flex-target="#flexBox" data-flex-prop="justifyContent">
+      <option value="flex-start">flex-start</option><option value="center">center</option><option value="flex-end">flex-end</option><option value="space-between">space-between</option><option value="space-around">space-around</option>
+    </select>
+    <div class="flex-box" id="flexBox"><div>1</div><div>2</div><div>3</div></div>
+  </div>
+  <span class="demo-label">▶ Grid (resize the window to see it adapt)</span>
+  <div class="demo-area"><div class="grid-box"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div></div></div>
+  <p><strong>Output:</strong> the three flex items change position when the drop-down changes. The six grid items automatically move to fewer or more columns as the window becomes narrower or wider.</p>
+</section>
+
+<section id="responsive" class="topic">
+  <h2>Responsive Web Design and Media Queries</h2>
+  <p><strong>Responsive web design</strong> means that a page adapts to the size of the screen. It uses flexible layouts (percentages, Flexbox, Grid), flexible images (<code>max-width: 100%</code>) and <strong>media queries</strong>, which apply CSS only when a condition is true. A mobile-first approach writes the small-screen style first and adds media queries for larger screens. The viewport meta tag in the HTML head is also required.</p>
+  <p><strong>Output:</strong> on a phone the menu items are stacked. When the screen is at least 768 pixels wide, they sit in one row.</p>
+</section>
+
+<section id="demo" class="topic">
+  <h2>Demonstration: Styled Profile Card with Hover Effects</h2>
+  <span class="demo-label">▶ Working output</span>
+  <p>Move your mouse over the card (or touch it on a phone). The card lifts up, the shadow grows and the avatar rotates. The button also changes colour.</p>
+  <div class="demo-area">
+    <div id="css-demo">
+      <style>
+        .pf-card {
+          max-width: 320px; margin: 0 auto; padding: 24px; text-align: center;
+          background: #ffffff; border: 1px solid #d7e8de; border-radius: 18px;
+          box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+          transition: transform 0.3s, box-shadow 0.3s;       /* smooth animation */
+        }
+        .pf-card:hover {                                       /* hover effect */
+          transform: translateY(-8px);
+          box-shadow: 0 16px 30px rgba(18, 57, 43, 0.25);
+        }
+        .pf-avatar {
+          width: 84px; height: 84px; margin: 0 auto 12px; border-radius: 50%;
+          display: flex; align-items: center; justify-content: center;   /* Flexbox centring */
+          background: #1f8a5b; color: #fff; font-size: 1.8rem; font-weight: 700;
+          transition: transform 0.3s;
+        }
+        .pf-card:hover .pf-avatar { transform: scale(1.12) rotate(8deg); }
+        .pf-skills { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 0; list-style: none; }
+        .pf-skills li { background: #e3f4ea; color: #12392b; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; }
+        .pf-btn { display: inline-block; margin-top: 8px; padding: 8px 22px; border-radius: 999px; background: #12392b; color: #fff; text-decoration: none; transition: background 0.3s; }
+        .pf-btn:hover { background: #2ea36b; color: #fff; }
+      </style>
+      <article class="pf-card">
+        <div class="pf-avatar">RA</div>
+        <h3 class="h5">Rikesh Acharya</h3>
+        <p>Junior Full Stack Developer</p>
+        <ul class="pf-skills"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+        <a href="#" class="pf-btn">View profile</a>
+      </article>
+    </div>
+  </div>
+
+
+  <h3>How it works</h3>
+  <ul class="explain">
+    <li>The class <code>.pf-card</code> uses the box model (<code>padding</code>, <code>border</code>, <code>border-radius</code>) and a <code>box-shadow</code> to create a modern card.</li>
+    <li><code>transition</code> tells the browser to animate changes smoothly over 0.3 seconds instead of jumping.</li>
+    <li>The <code>:hover</code> pseudo-class changes the card when the mouse is over it: <code>transform: translateY(-8px)</code> moves it up and the shadow becomes larger.</li>
+    <li><code>.pf-card:hover .pf-avatar</code> is a descendant selector: it rotates the avatar only while the card is hovered.</li>
+    <li>Flexbox (<code>display: flex</code>) centres the initials in the avatar and arranges the skill tags with <code>gap</code> and <code>flex-wrap</code>.</li>
+  </ul>
+  <div class="proves"><h4><i class="bi bi-patch-check-fill text-success"></i> What this demonstration proves</h4>
+  <p class="mb-0">It shows that I can use selectors, the box model, colours, Flexbox, pseudo-classes, transitions and transforms to turn plain HTML into an attractive, interactive component.</p></div>
+</section>
+
+</div></div></div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-site">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <h2>Rikesh Acharya</h2>
+        <p>Junior full stack developer. My works show what I have learned about HTML, CSS, Bootstrap and JavaScript, with working examples.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h3>Quick links</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><i class="bi bi-envelope"></i><a href="mailto:acharyarikesh2525@gmail.com">acharyarikesh2525@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt"></i><span>Ratnanagar-09, Chitwan</span></li>
+          <li><i class="bi bi-mortarboard"></i><span>ISMT College, Chitwan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">&copy; <span id="year">2026</span> Rikesh Acharya. All rights reserved.</div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

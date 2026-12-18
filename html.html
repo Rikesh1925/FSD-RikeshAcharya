@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HTML introduction, structure, tags, tables, forms, semantic elements and a working registration form.">
+  <title>HTML | Rikesh Acharya</title>
+  <!-- Bootstrap 5.3.8 and Bootstrap Icons 1.11.3 (loaded from CDN, internet needed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our own shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<!-- Navigation bar (fixed at top, collapses on small screens) -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Rikesh Acharya</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<header class="page-hero"><div class="container">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">HTML</li></ol></nav>
+  <h1>HTML (HyperText Markup Language)</h1>
+  <p>The language that gives every web page its structure and content.</p>
+</div></header>
+
+<div class="container mt-4"><div class="row g-4">
+<div class="col-lg-9 mx-auto">
+
+<section id="intro" class="topic">
+  <h2>Definition and Introduction</h2>
+  <p><strong>HTML</strong> stands for HyperText Markup Language. It is the standard language used to create web pages. HTML is a <em>markup</em> language, not a programming language: it does not calculate or make decisions. Instead, it uses <strong>tags</strong> to label each part of the content, for example "this is a heading" or "this is a paragraph". The browser reads these labels and displays the page.</p>
+  <p>The word <em>hypertext</em> refers to text that contains links to other pages. Links are the reason that the web is a connected network of documents.</p>
+</section>
+
+<section id="history" class="topic">
+  <h2>History and Purpose of HTML</h2>
+  <p>HTML was created by Tim Berners-Lee at CERN around 1991 so that scientists could share documents easily. HTML 2.0 became a standard in 1995 and HTML 4 followed in 1997. The World Wide Web Consortium (W3C) later worked on XHTML, but the web community preferred a more flexible approach, and <strong>HTML5</strong> was completed in 2014. HTML5 added semantic elements, built-in audio and video, form improvements and graphics support, so pages no longer need extra plug-ins. Today the standard is maintained as a "living standard" by WHATWG.</p>
+  <p>The purpose of HTML is to describe the <strong>meaning and structure</strong> of content. CSS then styles it and JavaScript makes it interactive.</p>
+</section>
+
+<section id="structure" class="topic">
+  <h2>HTML Document Structure</h2>
+  <p>Every HTML page follows the same basic skeleton. The <code>&lt;head&gt;</code> holds information about the page that is not displayed (title, character set, linked files). The <code>&lt;body&gt;</code> holds everything the visitor can see.</p>
+  <p><strong>What it does:</strong> The browser reads the DOCTYPE, builds the page from the tags, shows "My First Page" on the tab and displays a heading and a paragraph in the window. Most tags have an opening tag and a closing tag, such as <code>&lt;p&gt;...&lt;/p&gt;</code>. Some tags, such as <code>&lt;img&gt;</code> and <code>&lt;br&gt;</code>, are "void" and have no closing tag. Tags can also have <strong>attributes</strong> (for example <code>href</code> or <code>src</code>) that give extra information.</p>
+</section>
+
+<section id="tags" class="topic">
+  <h2>Commonly Used HTML Tags</h2>
+  <div class="table-wrap"><table class="table table-striped align-middle">
+    <thead><tr><th>Tag</th><th>Purpose</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code></td><td>Headings, from most to least important</td><td><code>&lt;h2&gt;Skills&lt;/h2&gt;</code></td></tr>
+      <tr><td><code>&lt;p&gt;</code></td><td>Paragraph of text</td><td><code>&lt;p&gt;I like coding.&lt;/p&gt;</code></td></tr>
+      <tr><td><code>&lt;a&gt;</code></td><td>Link to another page or section</td><td><code>&lt;a href="css.html"&gt;CSS&lt;/a&gt;</code></td></tr>
+      <tr><td><code>&lt;img&gt;</code></td><td>Image (the <code>alt</code> text describes it)</td><td><code>&lt;img src="me.jpg" alt="My photo"&gt;</code></td></tr>
+      <tr><td><code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></td><td>Unordered (bullets) and ordered (numbers) lists</td><td><code>&lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;/ul&gt;</code></td></tr>
+      <tr><td><code>&lt;div&gt;</code>, <code>&lt;span&gt;</code></td><td>Generic containers for grouping (block and inline)</td><td><code>&lt;div class="box"&gt;...&lt;/div&gt;</code></td></tr>
+      <tr><td><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></td><td>Important text and emphasised text</td><td><code>&lt;strong&gt;Warning&lt;/strong&gt;</code></td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Output:</strong> a large heading, a paragraph with bold text, a link that opens in a new tab, a small image, a bulleted list (HTML, CSS) and a numbered list (1. Write code, 2. Test in the browser).</p>
+</section>
+
+<section id="tables-forms" class="topic">
+  <h2>HTML Tables and Forms</h2>
+  <h3>Tables</h3>
+  <p>Tables display data in rows and columns. <code>&lt;table&gt;</code> is the container, <code>&lt;tr&gt;</code> is a row, <code>&lt;th&gt;</code> is a header cell and <code>&lt;td&gt;</code> is a data cell. Tables should be used for data only, not for page layout.</p>
+  <h3>Forms</h3>
+  <p>Forms collect information from users. A <code>&lt;form&gt;</code> contains controls such as <code>&lt;input&gt;</code> (text, email, password, checkbox, radio), <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code> and <code>&lt;button&gt;</code>. Each control should have a <code>&lt;label&gt;</code> linked by the <code>for</code> and <code>id</code> attributes, which helps screen reader users. HTML5 can also check input with attributes such as <code>required</code>, <code>minlength</code> and <code>type="email"</code>. The <code>action</code> attribute says where the data is sent and <code>method</code> says how (GET or POST).</p>
+</section>
+
+<section id="semantic" class="topic">
+  <h2>Semantic HTML Elements</h2>
+  <p><strong>Semantic elements</strong> have names that describe their meaning. HTML5 introduced several for page layout:</p>
+  <div class="row g-3 align-items-center">
+    <div class="col-md-6"><ul>
+      <li><code>&lt;header&gt;</code>: introductory content or the top of the page</li>
+      <li><code>&lt;nav&gt;</code>: main navigation links</li>
+      <li><code>&lt;main&gt;</code>: the main content (used once per page)</li>
+      <li><code>&lt;section&gt;</code>: a themed group of content</li>
+      <li><code>&lt;article&gt;</code>: self-contained content such as a blog post</li>
+      <li><code>&lt;aside&gt;</code>: related side content</li>
+      <li><code>&lt;footer&gt;</code>: bottom of a page or section</li>
+    </ul></div>
+    <div class="col-md-6"><div class="semantic-map" role="img" aria-label="Layout map of semantic elements">
+      <div class="wide">&lt;header&gt;</div><div class="wide">&lt;nav&gt;</div>
+      <div class="art">&lt;main&gt; with &lt;section&gt; and &lt;article&gt;</div><div class="aside">&lt;aside&gt;</div>
+      <div class="wide">&lt;footer&gt;</div>
+    </div></div>
+  </div>
+  <h3>Why semantic HTML is important</h3>
+  <ul>
+    <li><strong>Accessibility:</strong> screen readers use these elements to help blind users jump to the navigation or main content.</li>
+    <li><strong>SEO:</strong> search engines understand the structure and importance of the content better.</li>
+    <li><strong>Readability and maintenance:</strong> <code>&lt;nav&gt;</code> is clearer than a <code>&lt;div&gt;</code> with a class name, so teams can understand the code faster.</li>
+    <li><strong>Consistency:</strong> browsers and tools can offer features such as reader mode.</li>
+  </ul>
+</section>
+
+<section id="demo" class="topic">
+  <h2>Demonstration: Registration Form</h2>
+  <span class="demo-label">▶ Working output</span>
+  <p>This registration form uses only HTML5. Try submitting it empty, with a wrong email or with a short password: the browser shows validation messages by itself.</p>
+  <div class="demo-area">
+    <div id="html-demo">
+      <form class="plain-form" action="#" method="post" data-demo="#regResult">
+        <fieldset>
+          <legend>Create your student account</legend>
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="" required>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="" required>
+          <label for="password">Password (at least 8 characters)</label>
+          <input type="password" id="password" name="password" minlength="8" required>
+          <label for="course">Course</label>
+          <select id="course" name="course" required>
+            <option value="">-- Choose a course --</option>
+            <option>Computer Science</option>
+            <option>Software Engineering</option>
+            <option>Web Development</option>
+          </select>
+          <p class="mb-1 mt-3 fw-semibold">Preferred study mode</p>
+          <label class="fw-normal"><input type="radio" name="mode" value="campus" checked> On campus</label>
+          <label class="fw-normal"><input type="radio" name="mode" value="online"> Online</label>
+          <label for="bio">About you</label>
+          <textarea id="bio" name="bio" rows="3" placeholder="Tell us about your interests"></textarea>
+          <label class="fw-normal mt-3"><input type="checkbox" name="terms" required> I agree to the terms and conditions</label>
+          <button type="submit">Register</button>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+  <div id="regResult" role="status"></div>
+
+  <p class="small text-muted">Note: <code>data-demo</code> is a small hook for my JavaScript file. It only stops the page from reloading and shows the green message. The checking itself is done by HTML5.</p>
+
+  <h3>How it works</h3>
+  <ul class="explain">
+    <li><code>&lt;form&gt;</code> wraps all controls. <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code> group them and give the group a title.</li>
+    <li>Each <code>&lt;label for="..."&gt;</code> matches an input <code>id</code>, so clicking a label focuses its input.</li>
+    <li><code>type="email"</code> checks the email format and <code>type="password"</code> hides the characters. <code>required</code> blocks empty fields and <code>minlength="8"</code> checks the password length.</li>
+    <li><code>&lt;select&gt;</code> creates a drop-down list, radio buttons with the same <code>name</code> allow only one choice, and a checkbox accepts the terms.</li>
+    <li><code>&lt;textarea&gt;</code> allows several lines of text.</li>
+  </ul>
+  <div class="proves"><h4><i class="bi bi-patch-check-fill text-success"></i> What this demonstration proves</h4>
+  <p class="mb-0">It shows that I can write well-structured HTML5 forms with correct labels, input types, grouping and built-in validation, and that I understand how accessibility and user input are handled in HTML.</p></div>
+</section>
+
+</div></div></div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-site">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <h2>Rikesh Acharya</h2>
+        <p>Junior full stack developer. My works show what I have learned about HTML, CSS, Bootstrap and JavaScript, with working examples.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h3>Quick links</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><i class="bi bi-envelope"></i><a href="mailto:acharyarikesh2525@gmail.com">acharyarikesh2525@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt"></i><span>Ratnanagar-09, Chitwan</span></li>
+          <li><i class="bi bi-mortarboard"></i><span>ISMT College, Chitwan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">&copy; <span id="year">2026</span> Rikesh Acharya. All rights reserved.</div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

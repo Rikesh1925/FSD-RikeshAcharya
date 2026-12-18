@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bootstrap grid, components, utilities and a working responsive navbar and cards demonstration.">
+  <title>Bootstrap Framework | Rikesh Acharya</title>
+  <!-- Bootstrap 5.3.8 and Bootstrap Icons 1.11.3 (loaded from CDN, internet needed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our own shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<!-- Navigation bar (fixed at top, collapses on small screens) -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Rikesh Acharya</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<header class="page-hero"><div class="container">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Bootstrap</li></ol></nav>
+  <h1>Bootstrap Framework</h1>
+  <p>A ready-made toolkit of CSS and JavaScript for building responsive websites quickly.</p>
+</div></header>
+
+<div class="container mt-4"><div class="row g-4">
+<div class="col-lg-9 mx-auto">
+
+<section id="intro" class="topic">
+  <h2>Definition and Introduction</h2>
+  <p><strong>Bootstrap</strong> is a free and open-source <em>front-end framework</em>. It was first created at Twitter in 2011 and is now one of the most widely used tools for building responsive, mobile-first websites. A framework is a collection of pre-written code that solves common problems. Bootstrap provides CSS classes for layout and styling, ready-made components (navbar, cards, alerts, modals) and a small amount of JavaScript for interactive behaviour. This portfolio uses Bootstrap 5.3.8, which does not require jQuery.</p>
+  <p>To use Bootstrap, a page links the Bootstrap CSS file in the <code>&lt;head&gt;</code> and the Bootstrap JavaScript bundle before the closing <code>&lt;/body&gt;</code> tag (here through a CDN). After that, the developer adds classes to HTML elements.</p>
+</section>
+
+<section id="why" class="topic">
+  <h2>Why Bootstrap Is Used</h2>
+  <ul>
+    <li><strong>Speed:</strong> professional components are available immediately, so development is faster.</li>
+    <li><strong>Responsive by default:</strong> the grid and components adapt to mobile, tablet and desktop screens.</li>
+    <li><strong>Consistency:</strong> all elements follow one design system, which helps teams.</li>
+    <li><strong>Browser support:</strong> the code is tested in all modern browsers.</li>
+    <li><strong>Documentation and community:</strong> there are many examples and tutorials.</li>
+  </ul>
+</section>
+
+<section id="pros-cons" class="topic">
+  <h2>Advantages and Disadvantages</h2>
+  <div class="row g-3">
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-check-circle-fill"></i> Advantages</h3><ul class="mb-0">
+      <li>Fast to learn and use</li><li>Responsive grid system</li><li>Many ready-made components</li><li>Customisable with CSS variables and Sass</li><li>Accessibility features included</li></ul></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-exclamation-triangle-fill"></i> Disadvantages</h3><ul class="mb-0">
+      <li>Many websites look similar if it is not customised</li><li>Extra CSS is loaded even if not used (larger file)</li><li>Long class lists make HTML harder to read</li><li>Overriding default styles can be difficult</li><li>Developers may depend on it and not learn core CSS</li></ul></div></div>
+  </div>
+</section>
+
+<section id="grid" class="topic">
+  <h2>Grid System: Containers, Rows and Columns</h2>
+  <p>The Bootstrap grid is based on Flexbox and divides the width into <strong>12 columns</strong>. It has three levels:</p>
+  <ul>
+    <li><code>.container</code> (or <code>.container-fluid</code>): holds the content and centres it with side padding.</li>
+    <li><code>.row</code>: a horizontal group of columns.</li>
+    <li><code>.col-*</code>: columns. The numbers add up to 12 in one row. For example <code>col-md-4</code> takes 4 of 12 columns (one third) from the medium breakpoint upward. If columns do not fit, they wrap to the next line.</li>
+  </ul>
+  <p><strong>Output:</strong> on a phone the three columns are stacked; on a tablet A and B share a row and C is below; on a desktop all three are side by side. Spacing between columns is controlled with gutter classes such as <code>g-3</code>.</p>
+</section>
+
+<section id="breakpoints" class="topic">
+  <h2>Responsive Breakpoints</h2>
+  <p>Breakpoints are screen widths where the layout may change. Bootstrap is mobile-first, so a class such as <code>col-md-6</code> applies at that width <em>and above</em>.</p>
+  <div class="table-wrap"><table class="table table-striped">
+    <thead><tr><th>Breakpoint</th><th>Class infix</th><th>Screen width</th><th>Typical device</th></tr></thead>
+    <tbody>
+      <tr><td>Extra small</td><td>(none)</td><td>&lt; 576px</td><td>Phones</td></tr>
+      <tr><td>Small</td><td><code>sm</code></td><td>&ge; 576px</td><td>Large phones</td></tr>
+      <tr><td>Medium</td><td><code>md</code></td><td>&ge; 768px</td><td>Tablets</td></tr>
+      <tr><td>Large</td><td><code>lg</code></td><td>&ge; 992px</td><td>Laptops</td></tr>
+      <tr><td>Extra large</td><td><code>xl</code></td><td>&ge; 1200px</td><td>Desktops</td></tr>
+      <tr><td>XX-large</td><td><code>xxl</code></td><td>&ge; 1400px</td><td>Large desktops</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="components" class="topic">
+  <h2>Bootstrap Components</h2>
+  <p>Components are ready-made interface parts. The main ones used in this portfolio are:</p>
+  <div class="row g-3">
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-list"></i> Navbar</h3><p class="mb-0">A responsive navigation bar (<code>.navbar</code>) that collapses into a menu button on small screens. Used on every page of this site.</p></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-hand-index-thumb"></i> Buttons</h3><p class="mb-0">Styled with <code>.btn</code> plus a colour class such as <code>.btn-success</code> or <code>.btn-outline-dark</code>.</p></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-card-text"></i> Cards</h3><p class="mb-0">Flexible content boxes (<code>.card</code>, <code>.card-body</code>, <code>.card-title</code>) for the skills section of the home page.</p></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-bell"></i> Alerts</h3><p class="mb-0">Messages in colour, for example <code>.alert-success</code> or <code>.alert-danger</code>. They can include a close button.</p></div></div>
+    <div class="col-12"><div class="info-card"><h3><i class="bi bi-ui-checks"></i> Forms</h3><p class="mb-0">Inputs with <code>.form-control</code>, labels with <code>.form-label</code>, selects with <code>.form-select</code> and validation styles. Other components include modals, accordions, carousels, badges, tooltips and breadcrumbs.</p></div></div>
+  </div>
+</section>
+
+<section id="utilities" class="topic">
+  <h2>Bootstrap Utility Classes</h2>
+  <p>Utility classes do one small job each. They let developers style elements directly in the HTML without writing new CSS.</p>
+  <div class="table-wrap"><table class="table table-striped">
+    <thead><tr><th>Purpose</th><th>Examples</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>Spacing</td><td><code>m-3</code>, <code>p-4</code>, <code>mt-2</code>, <code>px-5</code></td><td>Margin and padding (m/p), side (t, b, s, e, x, y) and size 0 to 5</td></tr>
+      <tr><td>Colours</td><td><code>text-success</code>, <code>bg-dark</code></td><td>Text and background colours</td></tr>
+      <tr><td>Display</td><td><code>d-none</code>, <code>d-md-block</code></td><td>Show or hide at different breakpoints</td></tr>
+      <tr><td>Flex</td><td><code>d-flex</code>, <code>justify-content-between</code>, <code>align-items-center</code>, <code>gap-3</code></td><td>Flexbox layout without custom CSS</td></tr>
+      <tr><td>Text</td><td><code>text-center</code>, <code>fw-bold</code>, <code>fs-4</code></td><td>Alignment, weight and size</td></tr>
+      <tr><td>Borders and shadows</td><td><code>rounded-3</code>, <code>border</code>, <code>shadow-sm</code></td><td>Rounded corners, borders and shadows</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="demo" class="topic">
+  <h2>Demonstration: Responsive Navbar, Cards, Alert and Form</h2>
+  <span class="demo-label">▶ Working output</span>
+  <p>This demo uses only Bootstrap classes (no custom CSS). Resize the browser window: the cards change from three columns to one, and the navbar collapses into a menu button that you can click.</p>
+  <div class="demo-area p-0">
+    <div id="bs-demo">
+      <!-- 1. Responsive navbar -->
+      <nav class="navbar navbar-expand-md navbar-dark bg-dark rounded-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">MyShop</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#demoNav" aria-controls="demoNav" aria-expanded="false" aria-label="Toggle demo menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="demoNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="container py-4">
+        <!-- 2. Alert -->
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+          <strong>Welcome!</strong> Free delivery on orders over $50.
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+
+        <!-- 3. Responsive cards: 1 column on phones, 2 on tablets, 3 on desktops -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+          <div class="col"><div class="card h-100 shadow-sm">
+            <div class="card-body"><h5 class="card-title"><i class="bi bi-laptop"></i> Laptop</h5><p class="card-text">Light laptop for coding.</p><a href="#" class="btn btn-success rounded-pill">Buy now</a></div></div></div>
+          <div class="col"><div class="card h-100 shadow-sm">
+            <div class="card-body"><h5 class="card-title"><i class="bi bi-headphones"></i> Headphones</h5><p class="card-text">Noise cancelling for focus.</p><a href="#" class="btn btn-success rounded-pill">Buy now</a></div></div></div>
+          <div class="col"><div class="card h-100 shadow-sm">
+            <div class="card-body"><h5 class="card-title"><i class="bi bi-keyboard"></i> Keyboard</h5><p class="card-text">Comfortable mechanical keys.</p><a href="#" class="btn btn-success rounded-pill">Buy now</a></div></div></div>
+        </div>
+
+        <!-- 4. Form with Bootstrap classes -->
+        <form class="row g-3 mt-2" onsubmit="return false">
+          <div class="col-md-6"><label for="bsEmail" class="form-label">Email</label><input type="email" class="form-control" id="bsEmail" placeholder="name@example.com"></div>
+          <div class="col-md-6"><label for="bsPlan" class="form-label">Plan</label><select id="bsPlan" class="form-select"><option>Basic</option><option>Premium</option></select></div>
+          <div class="col-12"><button type="submit" class="btn btn-dark">Subscribe</button> <span class="badge text-bg-success">New</span></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <h3>How it works</h3>
+  <ul class="explain">
+    <li><code>navbar navbar-expand-md</code> makes the menu horizontal from 768px and collapsed below it. The toggler button uses <code>data-bs-toggle="collapse"</code> so Bootstrap's JavaScript opens and closes the menu without custom code.</li>
+    <li><code>alert alert-success alert-dismissible</code> creates a green message, and <code>data-bs-dismiss="alert"</code> closes it.</li>
+    <li><code>row row-cols-1 row-cols-md-2 row-cols-lg-3</code> sets how many cards fit per row at each breakpoint. <code>g-3</code> adds spacing and <code>h-100</code> makes all cards the same height.</li>
+    <li>The utility classes <code>shadow-sm</code>, <code>rounded-pill</code>, <code>py-4</code> and <code>mt-2</code> style the elements without writing CSS.</li>
+    <li>The form uses <code>form-label</code>, <code>form-control</code> and <code>form-select</code>, in a two-column grid with <code>col-md-6</code>.</li>
+  </ul>
+  <div class="proves"><h4><i class="bi bi-patch-check-fill text-success"></i> What this demonstration proves</h4>
+  <p class="mb-0">It shows that I can use Bootstrap's grid, breakpoints, components and utility classes to build a responsive interface quickly, and that I understand how the data attributes connect HTML to Bootstrap's JavaScript.</p></div>
+</section>
+
+</div></div></div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-site">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <h2>Rikesh Acharya</h2>
+        <p>Junior full stack developer. My works show what I have learned about HTML, CSS, Bootstrap and JavaScript, with working examples.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h3>Quick links</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><i class="bi bi-envelope"></i><a href="mailto:acharyarikesh2525@gmail.com">acharyarikesh2525@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt"></i><span>Ratnanagar-09, Chitwan</span></li>
+          <li><i class="bi bi-mortarboard"></i><span>ISMT College, Chitwan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">&copy; <span id="year">2026</span> Rikesh Acharya. All rights reserved.</div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

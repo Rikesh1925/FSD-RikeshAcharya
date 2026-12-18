@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Definition of full stack development, frontend, backend, databases, APIs and a working demonstration.">
+  <title>What is Full Stack Development? | Rikesh Acharya</title>
+  <!-- Bootstrap 5.3.8 and Bootstrap Icons 1.11.3 (loaded from CDN, internet needed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our own shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<!-- Navigation bar (fixed at top, collapses on small screens) -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Rikesh Acharya</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="full-stack.html">Full Stack Development</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<header class="page-hero"><div class="container">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Full Stack Development</li></ol></nav>
+  <h1>What is Full Stack Development?</h1>
+  <p>How the visible part of a website, the hidden server logic and the stored data work together.</p>
+</div></header>
+
+<div class="container mt-4"><div class="row g-4">
+<div class="col-lg-9 mx-auto">
+
+<section id="definition" class="topic">
+  <h2>Definition of Full Stack Development</h2>
+  <p>Full stack development means building both the <strong>frontend</strong> (the part of a website that users see and use) and the <strong>backend</strong> (the part that runs on a server and handles data and rules) of a web application. The word <em>stack</em> means a set of technologies that are layered on top of each other. A full stack developer understands every layer: the user interface, the server, the database and the way these parts communicate.</p>
+  <p>A full stack developer does not have to be an expert in everything. The important skill is to understand how each layer works so that a complete, working application can be designed, built, tested and maintained.</p>
+</section>
+
+<section id="front-vs-back" class="topic">
+  <h2>Frontend and Backend Development</h2>
+  <p>Frontend and backend development solve different problems. The frontend runs in the user's browser. The backend runs on a server that the user never sees directly.</p>
+  <div class="table-wrap"><table class="table table-striped align-middle">
+    <thead><tr><th>Feature</th><th>Frontend (client side)</th><th>Backend (server side)</th></tr></thead>
+    <tbody>
+      <tr><td>Where it runs</td><td>In the user's web browser</td><td>On a web server</td></tr>
+      <tr><td>Main purpose</td><td>Show content and let the user interact</td><td>Process requests, apply rules and manage data</td></tr>
+      <tr><td>Typical technologies</td><td>HTML, CSS, JavaScript, Bootstrap</td><td>Node.js, PHP, Python, Java, SQL</td></tr>
+      <tr><td>User can see the code?</td><td>Yes, the browser downloads it</td><td>No, it stays on the server</td></tr>
+      <tr><td>Example task</td><td>Display a login form</td><td>Check the password and create a session</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="frontend-tech" class="topic">
+  <h2>Frontend Technologies</h2>
+  <p>Three core technologies make up the frontend. Each has a clear job:</p>
+  <ul>
+    <li><strong>HTML</strong> gives the page its structure and content (headings, text, images, forms).</li>
+    <li><strong>CSS</strong> controls the appearance (colours, fonts, spacing and layout).</li>
+    <li><strong>JavaScript</strong> adds behaviour (reacting to clicks, checking forms and updating the page without reloading).</li>
+  </ul>
+  <p>Developers also use frameworks and libraries such as Bootstrap (for layout and components) to build responsive pages faster. In this portfolio I use HTML, CSS, Bootstrap and JavaScript.</p>
+</section>
+
+<section id="backend-tech" class="topic">
+  <h2>Backend Technologies</h2>
+  <p>The backend receives requests from the browser, decides what to do and sends back a response. It is built with a <strong>server-side programming language</strong> and usually a <strong>web framework</strong>. Common choices are:</p>
+  <ul>
+    <li><strong>JavaScript with Node.js</strong> (often with the Express framework), which lets developers use one language on both sides.</li>
+    <li><strong>PHP</strong>, widely used for websites and content management systems.</li>
+    <li><strong>Python</strong> (Django or Flask), <strong>Java</strong> (Spring) and <strong>C#</strong> (ASP.NET).</li>
+  </ul>
+  <p>Backend code is also responsible for security tasks such as login, permissions and protecting data from misuse.</p>
+</section>
+
+<section id="db-api" class="topic">
+  <h2>Databases and APIs</h2>
+  <h3>Databases</h3>
+  <p>A <strong>database</strong> is an organised store of data that continues to exist after the server stops. Relational databases such as MySQL and PostgreSQL store data in tables with rows and columns and are queried with SQL. Non-relational (NoSQL) databases such as MongoDB store data in flexible documents. Examples of stored data are user accounts, products and orders.</p>
+  <h3>APIs</h3>
+  <p>An <strong>API</strong> (Application Programming Interface) is a set of rules that allows one program to talk to another. In web development, the frontend usually calls a <strong>REST API</strong> on the backend using HTTP methods: <code>GET</code> reads data, <code>POST</code> creates data, <code>PUT</code> updates data and <code>DELETE</code> removes data. The server normally replies in <strong>JSON</strong> format, which is easy for JavaScript to read.</p>
+</section>
+
+<section id="responsibilities" class="topic">
+  <h2>Responsibilities of a Full Stack Developer</h2>
+  <div class="row g-3">
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-window"></i> User interface</h3><p class="mb-0">Design and build responsive, accessible pages that work on phones, tablets and computers.</p></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-hdd-network"></i> Server logic</h3><p class="mb-0">Write backend code, create APIs and apply business rules such as prices and permissions.</p></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-database"></i> Data management</h3><p class="mb-0">Design database tables, write queries and keep the data correct and backed up.</p></div></div>
+    <div class="col-md-6"><div class="info-card"><h3><i class="bi bi-shield-lock"></i> Security and quality</h3><p class="mb-0">Validate input, protect passwords, test the application and fix bugs.</p></div></div>
+    <div class="col-12"><div class="info-card"><h3><i class="bi bi-cloud-upload"></i> Version control and deployment</h3><p class="mb-0">Use Git to track changes, work with a team and publish the application to a web server.</p></div></div>
+  </div>
+</section>
+
+<section id="examples" class="topic">
+  <h2>Real-World Examples of Full Stack Applications</h2>
+  <div class="row g-3">
+    <div class="col-md-4"><div class="info-card"><h3><i class="bi bi-cart3"></i> Online shop</h3><p class="mb-0">The frontend shows products and a basket. The backend calculates totals and processes payments. The database stores products, customers and orders.</p></div></div>
+    <div class="col-md-4"><div class="info-card"><h3><i class="bi bi-people"></i> Social media</h3><p class="mb-0">The frontend shows a news feed. The backend checks who can see each post. The database stores profiles, posts and messages.</p></div></div>
+    <div class="col-md-4"><div class="info-card"><h3><i class="bi bi-bank"></i> Online banking</h3><p class="mb-0">The frontend shows balances. The backend checks identity and processes transfers securely. The database stores accounts and transactions.</p></div></div>
+  </div>
+</section>
+
+<section id="diagram" class="topic">
+  <h2>Diagram: Frontend, Backend and Database</h2>
+  <p>The diagram shows the path of data. The browser sends a request to the backend. The backend asks the database for data (or saves data). The result travels back to the browser, which updates the page.</p>
+  <div class="stack-diagram" role="img" aria-label="Diagram: frontend connects to backend with HTTP, backend connects to database with SQL">
+    <div class="node"><i class="bi bi-window-stack"></i><strong>Frontend</strong><span>HTML, CSS, JavaScript</span></div>
+    <div class="link"><span>HTTP request &rarr;</span><span>&larr; JSON response</span></div>
+    <div class="node"><i class="bi bi-hdd-rack"></i><strong>Backend</strong><span>Node.js, PHP, Python</span></div>
+    <div class="link"><span>SQL query &rarr;</span><span>&larr; Data rows</span></div>
+    <div class="node"><i class="bi bi-database"></i><strong>Database</strong><span>MySQL, MongoDB</span></div>
+  </div>
+</section>
+
+<section id="practical" class="topic">
+  <h2>A Practical Example: Adding a Task</h2>
+  <p>Imagine a to-do list website. When a user adds a task, these steps happen:</p>
+  <ol>
+    <li><strong>Frontend:</strong> The user types "Revise HTML" and clicks <em>Add</em>. JavaScript creates a request: <code>POST /api/tasks</code>.</li>
+    <li><strong>Backend:</strong> The server receives the request and checks that the title is not empty (validation).</li>
+    <li><strong>Database:</strong> The server saves the task with a command such as <code>INSERT INTO tasks (title) VALUES ('Revise HTML')</code>.</li>
+    <li><strong>Response:</strong> The server replies with status <code>201 Created</code> and the new task as JSON.</li>
+    <li><strong>Frontend:</strong> JavaScript receives the response and shows the new task on the page.</li>
+  </ol>
+  <p>The demonstration below simulates exactly this journey in the browser.</p>
+</section>
+
+<section id="demo" class="topic">
+  <h2>Demonstration: Frontend, Backend and Database Working Together</h2>
+  <span class="demo-label">▶ Working output</span>
+  <p>Type a task and press <strong>Add</strong>. Watch the backend log and the database table change. Try adding an empty task to see validation.</p>
+  <div class="demo-area">
+    <div id="fs-demo" class="row g-3">
+      <div class="col-lg-4"><div class="tier-box">
+        <h4><i class="bi bi-window-stack"></i> Frontend (browser)</h4>
+        <form id="fsForm" class="d-flex gap-2" novalidate>
+          <input id="fsTitle" class="form-control" type="text" placeholder="New task" aria-label="Task title">
+          <button class="btn btn-green" type="submit">Add</button>
+        </form>
+        <p id="fsMsg" class="small mt-2 mb-1" role="status"></p>
+        <ul id="fsList" class="small ps-3 mb-0"></ul>
+      </div></div>
+      <div class="col-lg-4"><div class="tier-box">
+        <h4><i class="bi bi-hdd-rack"></i> Backend (server)</h4>
+        <ol id="fsLog" class="log-list" reversed></ol>
+      </div></div>
+      <div class="col-lg-4"><div class="tier-box">
+        <h4><i class="bi bi-database"></i> Database (table: tasks)</h4>
+        <table class="table table-sm mb-2"><thead><tr><th>id</th><th>title</th></tr></thead><tbody id="fsRows"></tbody></table>
+        <button id="fsReset" class="btn btn-sm btn-outline-secondary" type="button">Empty database</button>
+      </div></div>
+    </div>
+  </div>
+  <script id="fs-code">
+    // DATABASE: an array that stores the saved rows
+    const fsDatabase = [];
+    let fsNextId = 1;
+
+    // Helper: write a line in the backend log
+    function fsAddLog(text) {
+      const li = document.createElement("li");
+      li.textContent = text;
+      document.getElementById("fsLog").prepend(li);
+    }
+
+    // DATABASE function: like  INSERT INTO tasks ...
+    function fsInsert(title) {
+      const row = { id: fsNextId++, title: title };
+      fsDatabase.push(row);
+      fsAddLog("Database: INSERT row id " + row.id);
+      return row;
+    }
+
+    // BACKEND function: receives a request and returns a response
+    function fsBackend(request) {
+      fsAddLog("Backend: received " + request.method + " " + request.url);
+      if (request.title.trim() === "") {            // validation
+        fsAddLog("Backend: title is empty, sending 400");
+        return { status: 400, message: "Please type a task title." };
+      }
+      const row = fsInsert(request.title.trim());
+      return { status: 201, data: row };
+    }
+
+    // FRONTEND: show the database rows and the task list
+    function fsRender() {
+      document.getElementById("fsRows").innerHTML = "";
+      document.getElementById("fsList").innerHTML = "";
+      fsDatabase.forEach(function (row) {
+        const tr = document.createElement("tr");
+        tr.innerHTML = "<td>" + row.id + "</td><td></td>";
+        tr.lastChild.textContent = row.title;      // textContent is safe against HTML injection
+        document.getElementById("fsRows").appendChild(tr);
+        const li = document.createElement("li");
+        li.textContent = row.title;
+        document.getElementById("fsList").appendChild(li);
+      });
+    }
+
+    // FRONTEND: when the form is submitted, send the request
+    document.getElementById("fsForm").addEventListener("submit", function (event) {
+      event.preventDefault();                       // stop the page from reloading
+      const input = document.getElementById("fsTitle");
+      const request = { method: "POST", url: "/api/tasks", title: input.value };
+      fsAddLog("Frontend: sent " + request.method + " " + request.url);
+      document.getElementById("fsMsg").textContent = "Waiting for the server...";
+      setTimeout(function () {                      // simulates network delay
+        const response = fsBackend(request);
+        if (response.status === 201) {
+          fsAddLog("Frontend: got 201, updating the page");
+          document.getElementById("fsMsg").textContent = "Saved: " + response.data.title;
+          input.value = "";
+          fsRender();
+        } else {
+          document.getElementById("fsMsg").textContent = response.message;
+        }
+      }, 400);
+    });
+
+    // Reset button empties the "database"
+    document.getElementById("fsReset").addEventListener("click", function () {
+      fsDatabase.length = 0; fsNextId = 1;
+      document.getElementById("fsLog").innerHTML = "";
+      document.getElementById("fsMsg").textContent = "";
+      fsRender();
+    });
+  </script>
+
+
+  <h3>How it works</h3>
+  <ul class="explain">
+    <li>The <code>fsDatabase</code> array plays the role of the database. <code>fsInsert()</code> adds a row, like an SQL <code>INSERT</code>.</li>
+    <li><code>fsBackend()</code> is the backend. It receives a request object, validates it and returns a response with a status code (201 = created, 400 = bad request).</li>
+    <li>The form's <code>submit</code> event is the frontend. It builds the request, waits briefly with <code>setTimeout</code> to imitate the network and then updates the page from the response.</li>
+    <li>A real application would send the request with <code>fetch()</code> to a server and use a real database such as MySQL, but the flow of data is the same.</li>
+  </ul>
+  <div class="proves"><h4><i class="bi bi-patch-check-fill text-success"></i> What this demonstration proves</h4>
+  <p class="mb-0">It shows that I understand the three layers of a web application, what each layer is responsible for, and how a request and a response travel between them, including validation and status codes.</p></div>
+</section>
+
+</div></div></div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-site">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <h2>Rikesh Acharya</h2>
+        <p>Junior full stack developer. My works show what I have learned about HTML, CSS, Bootstrap and JavaScript, with working examples.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h3>Quick links</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><i class="bi bi-envelope"></i><a href="mailto:acharyarikesh2525@gmail.com">acharyarikesh2525@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt"></i><span>Ratnanagar-09, Chitwan</span></li>
+          <li><i class="bi bi-mortarboard"></i><span>ISMT College, Chitwan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">&copy; <span id="year">2026</span> Rikesh Acharya. All rights reserved.</div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

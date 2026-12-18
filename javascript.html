@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JavaScript fundamentals, DOM, events, form validation and working calculator and counter demos.">
+  <title>JavaScript | Rikesh Acharya</title>
+  <!-- Bootstrap 5.3.8 and Bootstrap Icons 1.11.3 (loaded from CDN, internet needed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our own shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<!-- Navigation bar (fixed at top, collapses on small screens) -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Rikesh Acharya</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<header class="page-hero"><div class="container">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">JavaScript</li></ol></nav>
+  <h1>JavaScript</h1>
+  <p>The programming language that makes web pages interactive.</p>
+</div></header>
+
+<div class="container mt-4"><div class="row g-4">
+<div class="col-lg-9 mx-auto">
+
+<section id="intro" class="topic">
+  <h2>Definition and Introduction</h2>
+  <p><strong>JavaScript</strong> (JS) is a high-level programming language that runs in the web browser. It was created by Brendan Eich in 1995 and follows the ECMAScript standard. While HTML gives structure and CSS gives style, JavaScript gives <strong>behaviour</strong>: it can calculate, make decisions, react to the user and change the page while it is open. JavaScript can also run on servers using Node.js, so it is useful for full stack development.</p>
+  <h3>Importance of JavaScript in web development</h3>
+  <ul>
+    <li><strong>Interactivity:</strong> menus, sliders, calculators, games and live updates.</li>
+    <li><strong>Better user experience:</strong> forms can be checked immediately, without waiting for the server.</li>
+    <li><strong>Dynamic content:</strong> the page can load new data with <code>fetch()</code> without a full reload.</li>
+    <li><strong>Ecosystem:</strong> it is supported by every browser and has many tools and libraries.</li>
+    <li><strong>Full stack:</strong> one language can be used for the frontend and the backend.</li>
+  </ul>
+</section>
+
+<section id="basics" class="topic">
+  <h2>Variables, Data Types and Operators</h2>
+  <p><strong>Variables</strong> store data. JavaScript has three keywords to create them:</p>
+  <div class="table-wrap"><table class="table table-striped">
+    <thead><tr><th>Keyword</th><th>Scope</th><th>Can be reassigned?</th><th>Use</th></tr></thead>
+    <tbody>
+      <tr><td><code>var</code></td><td>Function scope</td><td>Yes</td><td>Older code; avoid in new code</td></tr>
+      <tr><td><code>let</code></td><td>Block scope</td><td>Yes</td><td>Values that change</td></tr>
+      <tr><td><code>const</code></td><td>Block scope</td><td>No</td><td>Values that do not change (default choice)</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Data types</strong> include: <em>string</em> (text), <em>number</em>, <em>boolean</em> (true or false), <em>undefined</em>, <em>null</em>, plus <em>objects</em> and <em>arrays</em>. <strong>Operators</strong> are arithmetic (<code>+ - * / % **</code>), comparison (<code>&gt; &lt; === !==</code>) and logical (<code>&amp;&amp; || !</code>). Use <code>===</code> (strict equality) instead of <code>==</code> because it does not convert types.</p>
+</section>
+
+<section id="control" class="topic">
+  <h2>Conditional Statements and Loops</h2>
+  <p><strong>Conditionals</strong> (<code>if</code>, <code>else if</code>, <code>else</code>, <code>switch</code> and the ternary operator <code>? :</code>) let the program choose a path. <strong>Loops</strong> (<code>for</code>, <code>while</code>, <code>for...of</code>, <code>forEach</code>) repeat code. Press <em>Run example</em> to execute the code and see the output.</p>
+  <script type="text/plain" id="js-ex1">
+    // ----- Variables -----
+    var oldStyle = "var is function scoped (older style)";
+    let score = 70;              // let: the value can change
+    const passMark = 40;         // const: cannot be reassigned
+    score = score + 15;
+    console.log("score =", score, "| passMark =", passMark);
+
+    // ----- Data types -----
+    const studentName = "Sam";   // string
+    const age = 21;              // number
+    const isStudent = true;      // boolean
+    let notSet;                  // undefined
+    const empty = null;          // null (typeof shows "object", a known JavaScript quirk)
+    console.log(typeof studentName, typeof age, typeof isStudent, typeof notSet, typeof empty);
+
+    // ----- Operators -----
+    console.log("Arithmetic:", 10 + 3, 10 - 3, 10 * 3, 10 / 3, 10 % 3, 2 ** 3);
+    console.log("Comparison:", 5 > 3, 5 === "5", 5 == "5");
+    console.log("Logical:", true && false, true || false, !true);
+
+    // ----- Conditional statements -----
+    if (score >= 70) {
+      console.log("Grade: Distinction");
+    } else if (score >= passMark) {
+      console.log("Grade: Pass");
+    } else {
+      console.log("Grade: Fail");
+    }
+    const result = score >= passMark ? "Passed" : "Failed";   // ternary operator
+    console.log("Ternary result:", result);
+
+    switch (age) {
+      case 18: console.log("Eighteen"); break;
+      case 21: console.log("Twenty-one"); break;
+      default: console.log("Another age");
+    }
+
+    // ----- Loops -----
+    for (let i = 1; i <= 3; i++) {
+      console.log("for loop, round " + i);
+    }
+    let count = 3;
+    while (count > 0) {
+      console.log("while loop, count " + count);
+      count--;
+    }
+  </script>
+  <button class="btn btn-green btn-sm" type="button" data-run="#js-ex1" data-out="#js-out1"><i class="bi bi-play-fill"></i> Run example</button>
+  <pre class="code-box mt-2" id="js-out1" aria-live="polite" style="min-height:3rem">Output appears here...</pre>
+  <p><strong>Explanation:</strong> The score becomes 85, so the first <code>if</code> condition is true and "Distinction" is printed. Strict equality shows <code>5 === "5"</code> is false while <code>5 == "5"</code> is true. The loops print three lines each.</p>
+</section>
+
+<section id="functions" class="topic">
+  <h2>Functions, Arrays and Objects</h2>
+  <p>A <strong>function</strong> is a reusable block of code that can take inputs (parameters) and return an output. An <strong>array</strong> is an ordered list of values, and an <strong>object</strong> stores related data as key-value pairs (properties) and can also contain functions (methods).</p>
+  <script type="text/plain" id="js-ex2">
+    // ----- Functions -----
+    function add(a, b) {            // function declaration
+      return a + b;
+    }
+    const square = (n) => n * n;    // arrow function
+    console.log("add(2, 3) =", add(2, 3), "| square(4) =", square(4));
+
+    // ----- Arrays -----
+    const skills = ["HTML", "CSS"];
+    skills.push("JavaScript");      // add to the end
+    console.log("Skills:", skills.join(", "), "| length:", skills.length);
+    skills.forEach((skill, index) => console.log((index + 1) + ". " + skill));
+    const upper = skills.map(s => s.toUpperCase());          // new array, changed values
+    const longNames = skills.filter(s => s.length > 3);      // new array, only matches
+    console.log("map:", upper.join(" "), "| filter:", longNames.join(" "));
+
+    // ----- Objects -----
+    const student = {
+      name: "Sam",
+      course: "Web Development",
+      modules: ["Web Development"],
+      greet() { return "Hi, I am " + this.name; }            // method
+    };
+    console.log(student.name, "|", student["course"], "|", student.greet());
+    student.year = 3;                                        // add a new property
+    for (const key in student) {
+      if (typeof student[key] !== "function") console.log(key + ":", student[key]);
+    }
+  </script>
+  <button class="btn btn-green btn-sm" type="button" data-run="#js-ex2" data-out="#js-out2"><i class="bi bi-play-fill"></i> Run example</button>
+  <pre class="code-box mt-2" id="js-out2" aria-live="polite" style="min-height:3rem">Output appears here...</pre>
+  <p><strong>Explanation:</strong> <code>add(2, 3)</code> returns 5. The array gets a third item, and <code>map</code> and <code>filter</code> create new arrays without changing the original. The object is read with dot notation (<code>student.name</code>) and bracket notation (<code>student["course"]</code>), and the <code>for...in</code> loop prints each property.</p>
+</section>
+
+<section id="dom" class="topic">
+  <h2>DOM Manipulation</h2>
+  <p>The <strong>DOM</strong> (Document Object Model) is a tree-shaped representation of the HTML page that the browser creates. JavaScript can use it to find elements, change their text, style or attributes, and add or remove elements, so the page updates instantly.</p>
+  <p>Both live demonstrations below use DOM methods: they read input values and write results back to the page.</p>
+</section>
+
+<section id="events" class="topic">
+  <h2>Events and Event Handling</h2>
+  <p>An <strong>event</strong> is something that happens on the page, such as a click, a key press, a change in an input or a form submission. An <strong>event handler</strong> (listener) is a function that runs when the event happens. The best method is <code>addEventListener</code>, which keeps JavaScript separate from HTML.</p>
+  <p>Other common events are <code>change</code>, <code>keydown</code>, <code>mouseover</code>, <code>focus</code>, <code>blur</code> and <code>DOMContentLoaded</code>.</p>
+</section>
+
+<section id="validation" class="topic">
+  <h2>Form Validation</h2>
+  <p><strong>Form validation</strong> checks that user input is complete and correct before it is used. Client-side validation with JavaScript gives instant feedback and a better experience, but it can be bypassed, so a real application must also validate on the server. The second demonstration on this page validates a sign-up form with JavaScript.</p>
+</section>
+
+<section id="demo" class="topic">
+  <h2>Demonstration 1: Interactive Calculator and Counter</h2>
+  <span class="demo-label">▶ Working output</span>
+  <p>Enter two numbers and press an operator button. Use the counter buttons to add, subtract and reset.</p>
+  <div class="demo-area">
+    <div id="js-demo" class="row g-4">
+      <div class="col-md-7">
+        <h4>Calculator</h4>
+        <div class="row g-2 mb-2">
+          <div class="col"><label for="inputA" class="form-label">First number</label><input id="inputA" type="number" class="form-control" value="12"></div>
+          <div class="col"><label for="inputB" class="form-label">Second number</label><input id="inputB" type="number" class="form-control" value="4"></div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mb-2">
+          <button type="button" class="btn btn-green calc-btn" data-op="+" aria-label="Add">+</button>
+          <button type="button" class="btn btn-green calc-btn" data-op="-" aria-label="Subtract">&minus;</button>
+          <button type="button" class="btn btn-green calc-btn" data-op="*" aria-label="Multiply">&times;</button>
+          <button type="button" class="btn btn-green calc-btn" data-op="/" aria-label="Divide">&divide;</button>
+          <button type="button" id="calcClear" class="btn btn-outline-secondary">Clear</button>
+        </div>
+        <p class="fs-5 mb-0" aria-live="polite">Result: <strong id="calcResult">-</strong></p>
+      </div>
+      <div class="col-md-5">
+        <h4>Counter</h4>
+        <p class="display-4 mb-2" id="counterOutput" aria-live="polite">0</p>
+        <div class="d-flex gap-2">
+          <button type="button" id="counterDown" class="btn btn-outline-dark" aria-label="Decrease">&minus;</button>
+          <button type="button" id="counterUp" class="btn btn-green" aria-label="Increase">+</button>
+          <button type="button" id="counterReset" class="btn btn-outline-secondary">Reset</button>
+        </div>
+        <p id="counterMsg" class="small mt-2 mb-0"></p>
+      </div>
+    </div>
+  </div>
+  <script id="js-code">
+    // ===== CALCULATOR =====
+    const inputA = document.getElementById("inputA");
+    const inputB = document.getElementById("inputB");
+    const calcResult = document.getElementById("calcResult");
+
+    function calculate(operator) {
+      const a = parseFloat(inputA.value);             // convert text to number
+      const b = parseFloat(inputB.value);
+      if (isNaN(a) || isNaN(b)) {                     // validation
+        calcResult.textContent = "Please enter two numbers";
+        return;
+      }
+      let answer;
+      switch (operator) {
+        case "+": answer = a + b; break;
+        case "-": answer = a - b; break;
+        case "*": answer = a * b; break;
+        case "/":
+          if (b === 0) { calcResult.textContent = "Cannot divide by zero"; return; }
+          answer = a / b;
+          break;
+      }
+      answer = Math.round(answer * 1000000) / 1000000;  // avoid long decimals
+      calcResult.textContent = a + " " + operator + " " + b + " = " + answer;
+    }
+
+    // Add one click handler to every operator button
+    document.querySelectorAll(".calc-btn").forEach(function (button) {
+      button.addEventListener("click", function () {
+        calculate(button.dataset.op);                 // reads data-op from the HTML
+      });
+    });
+    document.getElementById("calcClear").addEventListener("click", function () {
+      inputA.value = ""; inputB.value = ""; calcResult.textContent = "-";
+    });
+
+    // ===== COUNTER =====
+    let counter = 0;                                  // state: the current value
+    const counterOutput = document.getElementById("counterOutput");
+    const counterMsg = document.getElementById("counterMsg");
+
+    function updateCounter() {
+      counterOutput.textContent = counter;
+      if (counter > 0) counterMsg.textContent = "Positive number";
+      else if (counter < 0) counterMsg.textContent = "Negative number";
+      else counterMsg.textContent = "Zero";
+    }
+    document.getElementById("counterUp").addEventListener("click", function () { counter++; updateCounter(); });
+    document.getElementById("counterDown").addEventListener("click", function () { counter--; updateCounter(); });
+    document.getElementById("counterReset").addEventListener("click", function () { counter = 0; updateCounter(); });
+  </script>
+
+
+  <h3>How it works</h3>
+  <ul class="explain">
+    <li><code>document.getElementById()</code> selects the inputs and output elements (DOM).</li>
+    <li><code>parseFloat()</code> converts the text typed by the user into numbers. <code>isNaN()</code> checks that both values are valid.</li>
+    <li>A <code>switch</code> statement chooses the calculation. Division by zero is handled with an <code>if</code> condition.</li>
+    <li><code>forEach</code> loops through all calculator buttons and attaches a click event listener to each one, so only one function is needed.</li>
+    <li>The counter keeps its value in the variable <code>counter</code>. Each button changes it and calls <code>updateCounter()</code>, which writes the new value on the page.</li>
+  </ul>
+  <div class="proves"><h4><i class="bi bi-patch-check-fill text-success"></i> What this demonstration proves</h4>
+  <p class="mb-0">It shows that I can use variables, data conversion, conditions, switch statements, loops, functions, DOM methods and events together to build a working interactive feature.</p></div>
+</section>
+
+<section id="demo2" class="topic">
+  <h2>Demonstration 2: Form Validation with JavaScript</h2>
+  <span class="demo-label">▶ Working output</span>
+  <p>Press <strong>Sign up</strong> with empty or incorrect values to see error messages. Then enter valid values to see success.</p>
+  <div class="demo-area">
+    <form id="jsForm" class="row g-3" novalidate>
+      <div class="col-md-4">
+        <label for="vUser" class="form-label">Username (at least 3 characters)</label>
+        <input id="vUser" type="text" class="form-control" autocomplete="off">
+        <div class="invalid-feedback"></div>
+      </div>
+      <div class="col-md-4">
+        <label for="vEmail" class="form-label">Email</label>
+        <input id="vEmail" type="text" class="form-control" autocomplete="off">
+        <div class="invalid-feedback"></div>
+      </div>
+      <div class="col-md-4">
+        <label for="vPass" class="form-label">Password (8+ characters, with a number)</label>
+        <input id="vPass" type="password" class="form-control">
+        <div class="invalid-feedback"></div>
+      </div>
+      <div class="col-12"><button type="submit" class="btn btn-green">Sign up</button></div>
+    </form>
+    <div id="jsFormResult" role="status"></div>
+  </div>
+  <script id="js-valid-code">
+    const jsForm = document.getElementById("jsForm");
+
+    // Show an error message under one input
+    function showError(input, message) {
+      input.classList.add("is-invalid");
+      input.classList.remove("is-valid");
+      input.nextElementSibling.textContent = message;   // the .invalid-feedback div
+    }
+    function showOk(input) {
+      input.classList.remove("is-invalid");
+      input.classList.add("is-valid");
+    }
+
+    jsForm.addEventListener("submit", function (event) {
+      event.preventDefault();                           // do not reload the page
+      let isValid = true;
+
+      const user = document.getElementById("vUser");
+      if (user.value.trim().length < 3) { showError(user, "Username must have at least 3 characters."); isValid = false; }
+      else { showOk(user); }
+
+      const email = document.getElementById("vEmail");
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;   // regular expression for an email shape
+      if (!emailPattern.test(email.value.trim())) { showError(email, "Enter an email like name@example.com."); isValid = false; }
+      else { showOk(email); }
+
+      const pass = document.getElementById("vPass");
+      if (pass.value.length < 8 || !/\d/.test(pass.value)) { showError(pass, "Use at least 8 characters including a number."); isValid = false; }
+      else { showOk(pass); }
+
+      const result = document.getElementById("jsFormResult");
+      if (isValid) {
+        result.className = "alert alert-success mt-3";
+        result.textContent = "Success! Welcome, " + user.value.trim() + ".";
+      } else {
+        result.className = "alert alert-danger mt-3";
+        result.textContent = "Please fix the errors above.";
+      }
+    });
+  </script>
+
+  <h3>How it works</h3>
+  <ul class="explain">
+    <li>The form has <code>novalidate</code> so that the browser's default messages are replaced by my own JavaScript checks.</li>
+    <li>The <code>submit</code> event handler calls <code>event.preventDefault()</code>, then checks each field with conditions and <code>trim()</code> to ignore extra spaces.</li>
+    <li>A regular expression checks the email shape, and <code>/\d/.test()</code> checks that the password has at least one digit.</li>
+    <li><code>showError()</code> and <code>showOk()</code> add Bootstrap's <code>is-invalid</code> or <code>is-valid</code> classes and write the message with DOM methods. The variable <code>isValid</code> remembers if any check failed.</li>
+  </ul>
+  <div class="proves"><h4><i class="bi bi-patch-check-fill text-success"></i> What this demonstration proves</h4>
+  <p class="mb-0">It shows that I understand events, conditions, string methods, regular expressions and DOM updates, and that I know why input must be validated to give users clear feedback.</p></div>
+</section>
+
+</div></div></div>
+</main>
+
+<!-- Footer -->
+<footer class="footer-site">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <h2>Rikesh Acharya</h2>
+        <p>Junior full stack developer. My works show what I have learned about HTML, CSS, Bootstrap and JavaScript, with working examples.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h3>Quick links</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><i class="bi bi-envelope"></i><a href="mailto:acharyarikesh2525@gmail.com">acharyarikesh2525@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt"></i><span>Ratnanagar-09, Chitwan</span></li>
+          <li><i class="bi bi-mortarboard"></i><span>ISMT College, Chitwan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">&copy; <span id="year">2026</span> Rikesh Acharya. All rights reserved.</div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

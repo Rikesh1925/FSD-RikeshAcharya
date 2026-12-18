@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Rikesh Acharya, a junior full stack developer: works in HTML, CSS, Bootstrap and JavaScript.">
+  <title>Home | Rikesh Acharya</title>
+  <!-- Bootstrap 5.3.8 and Bootstrap Icons 1.11.3 (loaded from CDN, internet needed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Our own shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<!-- Navigation bar (fixed at top, collapses on small screens) -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-portfolio fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Rikesh Acharya</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<!-- ===== HERO SECTION ===== -->
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-7">
+        <h1>Hello, I am a Full Stack Developer</h1>
+        <p class="subtitle">Exploring the World of Web Development</p>
+        <p>I am a graduating student who enjoys building websites from the first idea to the finished product. I like frontend development because I can design pages that people see and use, and I like backend development because it makes those pages dynamic with data, logic and security. My goal is to create modern, responsive and accessible web applications. This portfolio shows what I have learned about HTML, CSS, Bootstrap and JavaScript, with a working demonstration and an explanation for each topic.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#works" class="btn btn-green btn-lg">My Works</a>
+          <a href="#about" class="btn btn-outline-green btn-lg">About Me</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <img src="assets/images/rikesh-acharya.jpg" alt="Rikesh Acharya" class="hero-photo" width="800" height="904">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ABOUT ME ===== -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="section-title">
+      <h2>About Me</h2>
+    </div>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-7">
+        <p>I am Rikesh Acharya, a graduating student on the way to becoming a full stack developer. I enjoy turning an idea into a working website, from the first sketch to the finished page that people can open and use.</p>
+        <p>I learn best by building. For every topic I have made a small working example and written down how it works. You can see all of this in My Works.</p>
+        <p>I am looking for a junior full stack developer position where I can keep learning and build useful, responsive and accessible web applications.</p>
+        <a href="contact.html" class="btn btn-green mt-2"><i class="bi bi-envelope"></i> Get in touch</a>
+      </div>
+      <div class="col-lg-5">
+        <div class="info-card about-works">
+          <h3><i class="bi bi-bar-chart-line-fill"></i> About My Works</h3>
+          <p class="small text-muted">My level of confidence in each topic shown in My Works.</p>
+            <div class="skill-row">
+              <div class="d-flex justify-content-between"><span>HTML</span><strong>90%</strong></div>
+              <div class="progress" role="progressbar" aria-label="HTML 90 percent" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="d-flex justify-content-between"><span>CSS</span><strong>85%</strong></div>
+              <div class="progress" role="progressbar" aria-label="CSS 85 percent" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="d-flex justify-content-between"><span>Bootstrap</span><strong>80%</strong></div>
+              <div class="progress" role="progressbar" aria-label="Bootstrap 80 percent" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="d-flex justify-content-between"><span>JavaScript</span><strong>75%</strong></div>
+              <div class="progress" role="progressbar" aria-label="JavaScript 75 percent" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width: 75%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="d-flex justify-content-between"><span>Full Stack Development</span><strong>70%</strong></div>
+              <div class="progress" role="progressbar" aria-label="Full Stack Development 70 percent" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width: 70%"></div></div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TECHNOLOGY CARDS ===== -->
+<section id="works" class="section-pad pt-0">
+  <div class="container">
+    <div class="section-title">
+      <h2>My Works</h2>
+      <p>Five topics I have worked on. Each page explains the topic in simple language, shows a working demonstration and explains how it works.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card skill-card"><div class="card-body p-4 d-flex flex-column">
+          <div class="skill-icon"><i class="bi bi-layers"></i></div>
+          <h3 class="h5 mt-0">Full Stack Development</h3>
+          <p>How the frontend, backend, database and API work together to build a complete web application.</p>
+          <a href="full-stack.html" class="btn btn-green mt-auto align-self-start">Learn More</a>
+        </div></div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card skill-card"><div class="card-body p-4 d-flex flex-column">
+          <div class="skill-icon"><i class="bi bi-filetype-html"></i></div>
+          <h3 class="h5 mt-0">HTML</h3>
+          <p>The structure of every web page: tags, lists, tables, forms and semantic elements.</p>
+          <a href="html.html" class="btn btn-green mt-auto align-self-start">Learn More</a>
+        </div></div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card skill-card"><div class="card-body p-4 d-flex flex-column">
+          <div class="skill-icon"><i class="bi bi-filetype-css"></i></div>
+          <h3 class="h5 mt-0">CSS</h3>
+          <p>Styling pages with colours, fonts, the box model, Flexbox, Grid and responsive design.</p>
+          <a href="css.html" class="btn btn-green mt-auto align-self-start">Learn More</a>
+        </div></div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card skill-card"><div class="card-body p-4 d-flex flex-column">
+          <div class="skill-icon"><i class="bi bi-bootstrap"></i></div>
+          <h3 class="h5 mt-0">Bootstrap</h3>
+          <p>Building responsive layouts quickly with the grid system, ready-made components and utility classes.</p>
+          <a href="bootstrap.html" class="btn btn-green mt-auto align-self-start">Learn More</a>
+        </div></div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card skill-card"><div class="card-body p-4 d-flex flex-column">
+          <div class="skill-icon"><i class="bi bi-filetype-js"></i></div>
+          <h3 class="h5 mt-0">JavaScript</h3>
+          <p>Adding behaviour to pages: variables, functions, DOM, events, form validation and interactive tools.</p>
+          <a href="javascript.html" class="btn btn-green mt-auto align-self-start">Learn More</a>
+        </div></div>
+      </div>
+    </div>
+    <h3 class="h5 text-center mt-5 mb-3">What each work includes</h3>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="info-card"><h3><i class="bi bi-journal-text"></i> Explanation</h3><p class="mb-0">Every page starts with clear definitions and examples written in simple English.</p></div></div>
+      <div class="col-md-4"><div class="info-card"><h3><i class="bi bi-play-circle"></i> Live demonstration</h3><p class="mb-0">Each topic has a working example that you can click, type into or resize.</p></div></div>
+      <div class="col-md-4"><div class="info-card"><h3><i class="bi bi-patch-check"></i> Evidence of learning</h3><p class="mb-0">A short section after each demonstration explains what it proves about my understanding.</p></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer-site">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <h2>Rikesh Acharya</h2>
+        <p>Junior full stack developer. My works show what I have learned about HTML, CSS, Bootstrap and JavaScript, with working examples.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h3>Quick links</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><i class="bi bi-envelope"></i><a href="mailto:acharyarikesh2525@gmail.com">acharyarikesh2525@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt"></i><span>Ratnanagar-09, Chitwan</span></li>
+          <li><i class="bi bi-mortarboard"></i><span>ISMT College, Chitwan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">&copy; <span id="year">2026</span> Rikesh Acharya. All rights reserved.</div>
+  </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
